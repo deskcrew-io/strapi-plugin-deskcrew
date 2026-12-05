@@ -1,6 +1,6 @@
 {
   "name": "strapi-plugin-deskcrew",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Turn Strapi entries (contact forms, feedback, support requests) into DeskCrew support tickets, and keep your DeskCrew widget key in one place.",
   "keywords": [
     "strapi",
